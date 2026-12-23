@@ -103,8 +103,8 @@
   ],
   "education": [
     { "course": "B.Tech, Computer Science and Engineering", "institute": "Dhanekula Institute of Engineering and Technology (Autonomous), Vijayawada", "board": "", "score": "CGPA 7.01", "year": "2023–2027" },
-    { "course": "Class XII", "institute": "Narayana Junior College for Girls, Vijayawada", "board": "CBSE", "score": "81%", "year": "2023" },
-    { "course": "Class X", "institute": "Narayana E-Techno School, Vijayawada", "board": "CBSE", "score": "85%", "year": "2021" }
+    { "course": "Class XII", "institute": "Jawahar Navodaya Vidyalaya, Veleru, Krishna District", "board": "CBSE", "score": "81%", "year": "2023" },
+    { "course": "Class X", "institute": "Jawahar Navodaya Vidyalaya, Veleru, Krishna District", "board": "CBSE", "score": "85%", "year": "2021" }
   ],
   "certifications": [
     { "name": "Responsive Web Development with HTML5, CSS3 and JavaScript", "issuer": "Infosys Springboard", "url": "" },
