@@ -1,0 +1,121 @@
+{
+  "lastUpdated": "2026-12-23",
+  "meta": {
+    "title": "Dattathreya Chari | Data Engineer",
+    "description": "Portfolio of Danumuri Dattathreya Chari, B.Tech CSE student (2027) and aspiring Data Engineer working with Python, SQL, MySQL, MongoDB, NLP pipelines and REST APIs."
+  },
+  "profile": {
+    "name": "Danumuri Dattathreya Chari",
+    "initials": "DC",
+    "targetRole": "Data Engineer",
+    "valueProposition": "B.Tech Computer Science student (class of 2027) who builds Python data pipelines, structured database schemas and API-driven systems using SQL, MySQL, MongoDB and NLP, including a resume analyzer powered by Google Gemini.",
+    "photo": "assets/photo.webp",
+    "photoAlt": "Portrait of Danumuri Dattathreya Chari in a navy blazer and white shirt",
+    "availability": "Open to entry-level opportunities",
+    "resume": "assets/resume.pdf",
+    "email": "datttux@gmail.com",
+    "github": "https://github.com/datttux",
+    "linkedin": "https://www.linkedin.com/in/dattathreya-chari-497237325/"
+  },
+  "highlights": [
+    "Python · SQL · MySQL",
+    "MongoDB Schema & Indexing",
+    "NLP Pipelines & Gemini API",
+    "Infosys Springboard & NPTEL certificates"
+  ],
+  "projects": [
+    {
+      "title": "AI Resume Analyzer & Job Recommendation System",
+      "period": "Jan 2025 – Apr 2025",
+      "domains": ["Data Pipelines", "NLP", "GenAI"],
+      "keywords": ["data pipeline", "API ingestion", "NLP", "semantic matching", "MongoDB", "LLM", "resume"],
+      "screenshot": "",
+      "screenshotAlt": "",
+      "problem": "Unstructured resumes and live job listings are hard to compare consistently without structured extraction and matching.",
+      "solution": "Built an end-to-end Python/Flask NLP pipeline that parses resumes to extract structured skills, keywords and experience patterns, stores processed records in MongoDB, ingests live job listings via the DuckDuckGo Search API, scores semantic similarity against job descriptions and enriches feedback through the Google Gemini REST API. Exposed the pipeline through a React.js interface.",
+      "stack": ["Python", "Flask", "NLP", "MongoDB", "Google Gemini API", "DuckDuckGo Search API", "REST APIs", "React.js"],
+      "evaluation": "",
+      "contribution": "",
+      "limitations": "",
+      "demo": "",
+      "github": "https://github.com/datttux/ai-resume-analyzer"
+    },
+    {
+      "title": "Student Placement Portal",
+      "period": "2026",
+      "domains": ["Database Design", "Backend APIs"],
+      "keywords": ["MongoDB", "Mongoose", "schema design", "indexing", "query performance", "REST API", "recruitment"],
+      "screenshot": "",
+      "screenshotAlt": "",
+      "problem": "Campus recruitment generates structured job, applicant and status data that needs consistent modeling, indexed storage and controlled access.",
+      "solution": "Designed structured MongoDB schemas via Mongoose with indexing and relational mapping to support efficient queries and scalability across student, recruiter and admin roles. Built 15+ MVC REST API endpoints with Node.js, Express.js and JWT role-based access to power job postings, application tracking and recruiter dashboards, connected to a React.js interface via Axios.",
+      "stack": ["MongoDB", "Mongoose", "Node.js", "Express.js", "REST APIs", "JWT", "React.js", "Axios"],
+      "evaluation": "",
+      "contribution": "",
+      "limitations": "",
+      "demo": "",
+      "github": "https://github.com/datttux/student-placement-portal"
+    }
+  ],
+  "about": [
+    "I am pursuing a B.Tech in Computer Science and Engineering at Dhanekula Institute of Engineering and Technology, Vijayawada (2023–2027).",
+    "I focus on data engineering fundamentals—writing Python and SQL, modeling relational and document databases in MySQL and MongoDB, building NLP processing pipelines and orchestrating REST APIs. Backed by regular practice in data structures, algorithms and DBMS, I am looking for an entry-level Data Engineer role where I can build reliable data systems and keep growing."
+  ],
+  "spokenLanguages": ["English", "Telugu", "Hindi"],
+  "skills": [
+    { "category": "Languages & Querying", "items": ["Python", "SQL", "JavaScript", "Java (basics)"] },
+    { "category": "Databases & Modeling", "items": ["MySQL", "MongoDB", "Mongoose", "Schema Design", "Indexing & Query Optimization"] },
+    { "category": "Data Pipelines & AI", "items": ["NLP Processing Pipelines", "Keyword & Skill Extraction", "Semantic Matching", "Google Gemini API", "DuckDuckGo Search API"] },
+    { "category": "APIs & Backend", "items": ["Flask", "Django", "Node.js", "Express.js", "REST APIs", "JWT"] },
+    { "category": "CS & Data Fundamentals", "items": ["DBMS", "Data Structures & Algorithms", "OOP", "Operating Systems (basics)", "Computer Networks (basics)"] },
+    { "category": "Web & Tools", "items": ["React.js", "Axios", "HTML", "CSS", "GitHub", "Postman"] }
+  ],
+  "capstone": {
+    "title": "",
+    "tagline": "",
+    "problem": "",
+    "solution": "",
+    "stack": [],
+    "architecture": [],
+    "evaluation": "",
+    "contribution": "",
+    "limitations": "",
+    "links": []
+  },
+  "journey": [
+    {
+      "type": "Training",
+      "title": "Six-month AI training program",
+      "organisation": "Calibo AI Academy",
+      "period": "",
+      "points": []
+    },
+    {
+      "type": "Internship",
+      "title": "MERN Stack Intern (short-term)",
+      "organisation": "ExcelR EdTech Pvt. Ltd., Andhra Pradesh",
+      "period": "May 2026 – Jun 2026",
+      "points": [
+        "Completed structured hands-on training in MongoDB, Express.js, React.js and Node.js, working with document storage and backend application logic.",
+        "Developed an understanding of how data flows between database layers, backend APIs and client-facing interfaces in end-to-end applications."
+      ]
+    }
+  ],
+  "education": [
+    { "course": "B.Tech, Computer Science and Engineering", "institute": "Dhanekula Institute of Engineering and Technology (Autonomous), Vijayawada", "board": "", "score": "CGPA 7.01", "year": "2023–2027" },
+    { "course": "Class XII", "institute": "Narayana Junior College for Girls, Vijayawada", "board": "CBSE", "score": "81%", "year": "2023" },
+    { "course": "Class X", "institute": "Narayana E-Techno School, Vijayawada", "board": "CBSE", "score": "85%", "year": "2021" }
+  ],
+  "certifications": [
+    { "name": "Responsive Web Development with HTML5, CSS3 and JavaScript", "issuer": "Infosys Springboard", "url": "" },
+    { "name": "Java Development Certificate", "issuer": "Infosys Springboard", "url": "" },
+    { "name": "Computer Vision", "issuer": "NPTEL", "url": "" }
+  ],
+  "achievements": [],
+  "blog": [],
+  "githubRepos": { "enabled": true, "username": "datttux", "count": 4 },
+  "contact": {
+    "intro": "Have an entry-level Data Engineer role or a data project to discuss? Send me a message.",
+    "formspreeEndpoint": ""
+  }
+}
